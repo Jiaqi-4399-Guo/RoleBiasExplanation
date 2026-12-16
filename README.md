@@ -1,2 +1,2 @@
 # RoleBiasExplanation
-This repository is for code in paper "X-RoBias: Bias Mitigation under Role Prompting via Dual Explanations"
+This repository is for the code in the paper "X-RoBias: Bias Mitigation under Role Prompting via Dual Explanations".
